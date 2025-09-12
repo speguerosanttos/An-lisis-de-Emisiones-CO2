@@ -100,5 +100,5 @@ El dashboard operativo incluye:
 - `owid-co2-data.csv` → Dataset original  
 - `analisis_co2.ipynb` → Notebook con el análisis exploratorio.  
 - `emisiones_co2_limpio.csv` → Dataset limpio y transformado.  
-- `Dashboard_CO2.pbix` → Dashboard interactivo en Power BI.  
+- `analisis_emisiones_Co2.pbix` → Dashboard interactivo en Power BI.  
 - `README.md` → Este documento.
