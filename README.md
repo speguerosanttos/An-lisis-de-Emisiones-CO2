@@ -97,6 +97,7 @@ El dashboard operativo incluye:
 
 ## 📂 Archivos del proyecto  
 
+- `owid-co2-data.csv` → Dataset original  
 - `EDA_emisiones.ipynb` → Notebook con el análisis exploratorio.  
 - `emisiones_co2_limpio.csv` → Dataset limpio y transformado.  
 - `Dashboard_CO2.pbix` → Dashboard interactivo en Power BI.  
